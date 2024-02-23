@@ -1,17 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <integer-array name="images">
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-        <item>@drawable/ic_track_black</item>
-    </integer-array>
 
     {"RequestKey":"getOutstaionPackage","Message":"Package","Status":"Success","Package":[{"Car":"DZIRE","Car_category":"18
     SEATER or

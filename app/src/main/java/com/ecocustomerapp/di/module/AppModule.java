@@ -63,7 +63,7 @@ public class AppModule {
     CalligraphyConfig provideCalligraphyDefaultConfig() {
         return new CalligraphyConfig.Builder()
                 .setDefaultFontPath("fonts/source-sans-pro/SourceSansPro-Regular.ttf")
-                .setFontAttrId(R.attr.fontPath)
+//                .setFontAttrId(R.attr.fontPath)
                 .build();
     }
 

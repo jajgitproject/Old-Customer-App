@@ -1,16 +1,16 @@
 apply plugin: 'com.android.application'
 apply plugin: 'kotlin-android'
 apply plugin: 'kotlin-kapt'
-apply plugin: 'kotlin-android-extensions'
+apply plugin: 'kotlin-parcelize'
 
 android {
-    compileSdkVersion 31
-    buildToolsVersion '31.0.0'
+    compileSdk 34
+    buildToolsVersion = '34.0.0'
 
     defaultConfig {
         applicationId "com.ecocustomerapp"
         minSdkVersion 23
-        targetSdkVersion 31
+        targetSdk 34
         versionCode 2
         versionName "1.0"
 
@@ -22,11 +22,25 @@ android {
         dataBinding = true
         // for view binding :
         viewBinding true
+        buildConfig true
     }
     compileOptions {
-        sourceCompatibility = '1.8'
-        targetCompatibility = '1.8'
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+    kotlin {
+        jvmToolchain {
+            languageVersion.set(JavaLanguageVersion.of(17))
+        }
+        // Or shorter:
+        jvmToolchain(17)
+        // For example:
+        jvmToolchain(17)
+    }
+    namespace 'com.ecocustomerapp'
 
     buildTypes {
         debug {
