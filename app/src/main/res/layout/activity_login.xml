@@ -28,11 +28,11 @@
             android:orientation="vertical">
 
             <ImageView
-                android:layout_width="@dimen/dp_103"
-                android:layout_height="@dimen/dp_34"
+                android:layout_width="@dimen/dp_82"
+                android:layout_height="@dimen/dp_82"
                 android:layout_marginTop="@dimen/dp_22"
                 android:contentDescription="@string/logo"
-                android:src="@drawable/header_logo" />
+                android:src="@drawable/ecologo_new" />
 
 
             <TextView

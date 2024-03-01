@@ -32,18 +32,5 @@ public class ModeViewModel extends BaseViewModel<ModeNavigator, FragmentModeBind
     public void comingSoon() {
         Toast.makeText(getNavigator().getContext(), "Coming soon!", Toast.LENGTH_SHORT).show();    }
 
-    void setPager() {
-        List<Integer> sliderItems = new ArrayList<>();
-        sliderItems.add(R.drawable.promo_image);
-        sliderItems.add(R.drawable.promo_image);
-        sliderItems.add(R.drawable.promo_image);
-        ViewPager viewPager = getBinding().photosViewpager;
-        viewPager.setAdapter(new ModePagerAdapter(getNavigator().getContext(), sliderItems));
-        getBinding().viewpagerTab.setupWithViewPager(viewPager);
-        View tab = ((ViewGroup) getBinding().viewpagerTab.getChildAt(0)).getChildAt(1);
-        ViewGroup.MarginLayoutParams p = (ViewGroup.MarginLayoutParams) tab.getLayoutParams();
-        p.setMargins(50, 0, 50, 0);
-    }
-
 
 }

@@ -33,18 +33,14 @@
                 android:backgroundTint="@color/white"
                 app:popupTheme="@style/AppTheme.PopupOverlay">
 
-                <TextView
+                <ImageView
                     android:id="@+id/txt_home"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    app:font="@{`regular`}"
                     android:layout_gravity="center"
                     android:gravity="center"
-                    android:textStyle="normal"
-                    android:textSize="@dimen/sp_11"
-                    android:textColor="@color/black"
-                    android:letterSpacing="0.1"
-                    android:text=" "/>
+                    android:padding="@dimen/dp_5"
+                    android:src="@drawable/ecologo_new"/>
             </androidx.appcompat.widget.Toolbar>
 
         </com.google.android.material.appbar.AppBarLayout>

@@ -42,7 +42,6 @@ public class ModeFragment extends BaseFragment<FragmentCallback, FragmentModeBin
         super.onViewCreated(view, savedInstanceState);
         FragmentModeBinding fragmentModeBinding =getViewDataBinding();
         mViewModel.setBinding(fragmentModeBinding);
-        mViewModel.setPager();
     }
 
 

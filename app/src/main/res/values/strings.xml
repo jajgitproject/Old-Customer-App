@@ -77,8 +77,8 @@
     <string name="corporate">Corporate</string>
     <string name="booking_for_someone_else">Booking for someone else?</string>
     <string name="country">Country</string>
-    <string name="pickup_address">(Landmark, BuildingName, Door number)</string>
-    <string name="pickup__address">Pickup address</string>
+    <string name="pickup_address">Pickup address</string>
+    <string name="pickup_location">Pickup location</string>
     <string name="date_time">DATE &amp; TIME</string>
     <string name="duty_type">DUTY TYPE</string>
     <string name="fare">TOTAL_FARE</string>
@@ -109,8 +109,8 @@
     <string name="picker_today">Today</string>
     <string name="picker_am">AM</string>
     <string name="picker_pm">PM</string>
-    <string name="drop_address">(Landmark, BuildingName, Door number)</string>
-    <string name="drop__address">Drop address</string>
+    <string name="drop_address">Drop address</string>
+    <string name="drop_location">Drop Location</string>
     <string name="round_trip">Round trip</string>
     <string name="one_way">One way</string>
     <!-- TODO: Remove or change this placeholder text -->
@@ -178,7 +178,7 @@
     <string name="book">Book</string>
     <string name="departure_time">Departure Time</string>
     <string name="change_password">Change Password</string>
-    <string name="choose_drive_mode">Choose Drive Mode</string>
+    <string name="choose_drive_mode">CHOOSE SERVICE</string>
     <string name="india_chauffeur_drive">India Chauffeur Drive</string>
     <string name="india_self_drive">India Self Drive</string>
     <string name="international_chauffeur_drive">International Chauffeur Drive</string>

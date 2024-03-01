@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "eco-customer-app-bec39",
+  "private_key_id": "d33e989344f2f47f078870e14faf7c86f56200b5",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDUHd9d9bxBG5Qa\nfzCDfptY1HOjAIS7+HTri6EO5u9KQTLSwTbDel9ty+eFyFHbCi3FUsB4G0o6ZLaH\nhpzmOFuWyMDaGY11cPO3oiF0S0QClioG3MePzTw5u7N0kDXdIcRjfskHK+CTmaxs\nDmyvs+/LiMd9J8Y4Qikr4hj7Tr613CPVViIBX/+q4UTftRCjpyb4HCilgUeOrbDf\nUCi2xswhH0ZYxuiSA4HXVlUopZAkqu5hsAD85mQxAkwo3cL7lE2R0EKvdD8kILhI\nn29aXWiTlfFa9Rs736bkYlNCq/dhF5J15YvfFDUrcryVn3/QIM9YeK1wCvPj4/Jn\n+B3iM+5JAgMBAAECggEAGJCOZ02SYUvgqUzk1mWZd1PAlzZJKOegyrfJ4srrGANY\nRRYBJz7gbFEP3UC8p2GUuWRYS9CFQSFGuN07Bbety6wwwVFHk5E4Ive7aMIKp0Nd\nV0bG3v1v+xOkuFwMZjEx6CqCUg/1GxgnOABXpTrGYMt/UXGDas0mrXaqrqKI7Xsn\nXTSdnDKvELdwtGe0Q8jOPtfEi1GdklM5x7jW1Ep+QuhssWRnVoz1toJYmGxdMpkO\n9xuQXOYSz2k1iGbYDlgblOmXK7UV5DUUVXGIWdS/ssaUO+povOsWeU2ZbbHJGcw4\ntfh2xj/lHjQtThyJeKI6FnbodBO2tJBTCt8DXLhRHQKBgQDxfbf0PJLNJNtkKVx8\n4sb6OhEGUvzyTIGJVda+wW3yWTUzV8Gqf7GkzmmvHDhX9rHp4FVDW3cdSkhn/NEw\n7Rw74eSakX9Rg89NfKIcZvIsMUBE8uDSZOKNNLg+uDwE6IK5ZeFL4ZANcsHOgJxu\nE7fbrxXgVavcGgMxS72FiOP0NwKBgQDg3FuOjs/xbvfgeFvcMGss5n8kJu6qSGK5\n5L/bgCtOxum9OS2Dlz1s45gvXDX7fT2yDVmiX1H8kPvQIIXwOXsHUfQ4qa44lko5\nxPeKZu4F8tYPn62tl3sXZt9WfAE9n9rX14BoX/aFfNrzpihmakmUu7C1jHah8udp\nlduO8nrxfwKBgQDalSjEcW+PMCVE7AtDHyFrrNNsHgHGb2lwnbnav8p86jI1XuF1\nKk/pFMykK670L9+qCdwjM88FPA990GCpIHXF3hnFrpzHc79YK8+wVZ4uUgYSYqUM\nyzQlC+sZGjl5V9u7ZHQg8vIoug6ik9cD6+Une7sZa3I7r2/kVuIc1GNA0QKBgQCb\nFV/QIo8oZPBw0JIKexpwDUkDFhblOqdcrnfkW7GC043CA/1wFI842n/Lqj1RBj/W\n3X5EjpltKFGEaen2lK5VjiByNBUE0iK/VSmlOvhPAfzBKdAPObqbmUfPzhbM+cNl\nuivF0Omlh0c7ZA3ZFNVKz2hAzm/DolQYblLPdE124QKBgQCsFIXvQR2BdauodzFZ\nuuxjneQ0GMW/Tn3qffl+06kEC3oLX5VIA4NWWQP9W8Gt7W0Ymo6F9DfZxhaFo5q+\nkUKFzER8AclzwidRmslTE4EP0VXYVtaY3s0qWwD6Pw+4eYxXfwmXZlkW87QVXM+s\nKesnNDHDAvJeD0AYhYAa+s1vLg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "eco-customer-app@eco-customer-app-bec39.iam.gserviceaccount.com",
+  "client_id": "110771318445048216967",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/eco-customer-app%40eco-customer-app-bec39.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
