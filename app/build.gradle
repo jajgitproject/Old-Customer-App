@@ -27,7 +27,7 @@ android {
         applicationId "com.ecocustomerapp"
         minSdkVersion 23
         targetSdk 34
-        versionCode 10
+        versionCode 11
         versionName "1.3"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -75,7 +75,6 @@ android {
             signingConfig signingConfigs.debug
         }
         release {
-            minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             buildConfigField("String", "BASE_URL", "\"https://ecocustomerapp.com/\"")
             buildConfigField("String", "OSM_URL", "\"https://nominatim.openstreetmap.org/\"")
