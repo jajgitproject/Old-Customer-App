@@ -29,11 +29,17 @@ public class PackageRequest {
     @SerializedName("CustomerID")
     private String CustomerID;
 
-
-
     @Expose
     @SerializedName("dropOffDateTime")
     private String dropOffDateTime;
+
+    @Expose
+    @SerializedName("DropCity")
+    private String dropCity;
+
+    @Expose
+    @SerializedName("hourly_package")
+    private String hourlyPackage;
 
 
     public PackageRequest setCity(String city) {
@@ -76,6 +82,16 @@ public class PackageRequest {
 
     public PackageRequest setCustomerID(String customerID) {
         CustomerID = customerID;
+        return this;
+    }
+
+    public PackageRequest setDropCity(String dropCity) {
+        this.dropCity = dropCity;
+        return this;
+    }
+
+    public PackageRequest setHourlyPackage(String hourlyPackage) {
+        this.hourlyPackage = hourlyPackage;
         return this;
     }
 

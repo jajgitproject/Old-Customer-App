@@ -185,7 +185,10 @@ public class AirportViewModel extends BaseViewModel<AirportNavigator, FragmentAi
         if (getBinding().getBooking().getDate() == null || getBinding().getBooking().getTime() == null) {
             getNavigator().showToast("Please select date & time");
             return false;
-        } else {
+        } if (getBinding().getBooking().getCity_terminal().split("\\|").length<2){
+            getNavigator().showToast("Please select city from list");
+            return false;
+        }else {
             String[] city_terminal = getBinding().getBooking().getCity_terminal().split("\\|");
             if (getBinding().getBooking().fromAirport()) {
                 getBinding().getBooking().setDropCity(city_terminal[0]);

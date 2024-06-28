@@ -36,7 +36,9 @@ public class CarViewModel extends BaseViewModel<CarNavigator, FragmentCarBinding
                 .setCity(getBinding().getBooking().getCity())
                 .setPassengerId(getDataManager().getPassengerId())
                 .setPassengerType(getDataManager().getPassengerType())
-                .setBookingType(getBinding().getBooking().getBookingType());
+                .setBookingType(getBinding().getBooking().getBookingType())
+                .setDropCity(getBinding().getBooking().getDropCity())
+                .setHourlyPackage(getBinding().getBooking().getHourlyPackage());
 
         if (getDataManager().getCustomerType().equals("Booker")) {
             request.setCustomerID(getDataManager().getCustomerId());

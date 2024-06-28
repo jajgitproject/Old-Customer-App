@@ -33,7 +33,7 @@ public class OutstationViewModel extends BaseViewModel<OutstationNavigator, Frag
     }
 
     private String pick_date;
-    private String drop_date;
+    private String drop_date="00";
 
 
     public void clearText(View view) {
@@ -86,15 +86,16 @@ public class OutstationViewModel extends BaseViewModel<OutstationNavigator, Frag
     public void getCities() {
         getBinding().crdDrop.setVisibility(getBinding().rdGroup.getCheckedRadioButtonId() == getBinding().oneWay.getId() ? View.GONE : View.VISIBLE);
         getBinding().getBooking().setOneway(getBinding().rdGroup.getCheckedRadioButtonId() == getBinding().oneWay.getId());
+        getBinding().getBooking().setHourlyPackage("oneway");
         getBinding().setOnCheckChange(new RadioGroup.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(RadioGroup radioGroup, int i) {
                 getBinding().getBooking().setOneway(i == getBinding().oneWay.getId());
                 getBinding().crdDrop.setVisibility(i == getBinding().oneWay.getId() ? View.GONE : View.VISIBLE);
                 if (i == getBinding().oneWay.getId()) {
-                    getBinding().getBooking().setHourlyPackage("One Way");
+                    getBinding().getBooking().setHourlyPackage("oneway");
                 } else if (i == getBinding().rounded.getId()) {
-                    getBinding().getBooking().setHourlyPackage("Two Way");
+                    getBinding().getBooking().setHourlyPackage("roundTrip");
                 }
             }
         });
@@ -226,13 +227,13 @@ public class OutstationViewModel extends BaseViewModel<OutstationNavigator, Frag
         } else {
 
             getBinding().getBooking().setPickUpCity(getBinding().getBooking().getCityGeoName());
-            getBinding().getBooking().setPickUpDateTime(pick_date + ":00");
-            getBinding().getBooking().setDropOffDateTime(drop_date + ":00");
+            getBinding().getBooking().setPickUpDateTime(getBinding().txtPickDateTime.getText().toString() + ":00");
+            getBinding().getBooking().setDropOffDateTime(getBinding().txtDropDateTime.getText().toString() + ":00");
             getBinding().getBooking().setPackageType(OUTSTATION);
             getBinding().getBooking().setTripType(OUTSTATION);
             getBinding().getBooking().setOriginAddress("");
             getBinding().getBooking().setDestination_address("");
-            getBinding().getBooking().setTripTo(getBinding().getBooking().getDropCity());
+            getBinding().getBooking().setDropCity(getBinding().getBooking().getDropCity());
         }
         return true;
     }
